@@ -16,3 +16,5 @@ Get together and write down feedback from the recent Sat 8pm playtest.
 - Bullets are too small.
 - Hit boxes on asteroids are often wrong, either go inside of asteroid or can't move to spots where there is no asteroid.
 - Red is the wrong color for good things.
+
+### Chris gathered
